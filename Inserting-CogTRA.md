@@ -37,7 +37,7 @@ kmod-ath9k-htc_2.6.32.27+2012-03-01-1_ar71xx.ipk
 kmod-ath9k_2.6.32.27+2012-03-01-1_ar71xx.ipk 
 ```
 
-Remove old packages and install the new ones using the [install.sh](http://code.google.com/p/cogtra/downloads/detail?name=install.sh) bash script to do the entire hard work.
+Remove old packages and install the new ones using the [install.sh](https://github.com/ljerezchaves/cogtra/blob/master/rspro-files/install.sh) bash script to do the entire hard work.
 
 ## Other algorithms
 If you want to use other algorithms (existing algorithms or implement a new one), you need to modify the two files: 
