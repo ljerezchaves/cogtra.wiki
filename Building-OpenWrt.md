@@ -28,7 +28,7 @@ Now you can select the options that matchs your hardware. Be careful! You should
 * http://wiki.openwrt.org/doc/start
 * http://www.openwrt.org
 
-The CogTRA code in this project was tested in a Ubiquiti RouterStation Pro equipped with an Atheros Chipset. You can check the configuration for this hardware at [RSProConfiguration](RSPro-configuration.md)
+The CogTRA code in this project was tested in a Ubiquiti RouterStation Pro equipped with an Atheros Chipset. You can check the configuration for this hardware at [[RSPro Configuration|RSPro-configuration]].
 
 ## Compiling OpenWRT
 In order to compile the code just execute:
