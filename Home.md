@@ -4,5 +4,5 @@ Here you can find some tutorials concerning compilation and installation of this
 
 * [[Building OpenWrt|Building-OpenWrt]] This tutorial explains how to build the OpenWRT from source code.
 * [[RSPro Configuration|RSPro-configuration]] This tutorial explains how to configure OpenWrt firmware to match Ubiquiti RouterStation Pro hardware (which was used for this implementation).
-* [[Inserting CogTRA|Inserting-CogTRA]] This tutorial explains how to compile and install CogTRA algorithm into OpenWrt.
 * [[Wireless Config|]] This tutorial explains how to configure the OpenWrt wireless at RSPro.
+* [[Inserting CogTRA|Inserting-CogTRA]] This tutorial explains how to compile and install CogTRA algorithm into OpenWrt.
