@@ -58,7 +58,6 @@ and select:
 
 These are the basic packages. Of course you can select any other packages you want, specially those tools on network section.
 
-At Downloads you can find aditional files:
-  * The [.config](http://code.google.com/p/cogtra/downloads/detail?name=dot_config) file that we have used in our experiments
-  * The [installed\_packages.txt](http://code.google.com/p/cogtra/downloads/detail?name=installed_packages.txt) file with the complete list of packages (with versions) that were installed
-  * The [OpenWrt custom firmware](http://code.google.com/p/cogtra/downloads/detail?name=openwrt-ar71xx-ubnt-rspro-squashfs-factory.bin) ready for installation
+Here you can find additional files:
+  * The [.config](https://github.com/ljerezchaves/cogtra/blob/master/rspro-files/dot_config.txt) file that we have used in our experiments
+  * The [installed\_packages.txt](https://github.com/ljerezchaves/cogtra/blob/master/rspro-files/installed_packages.txt) file with the complete list of packages (with versions) that were installed
