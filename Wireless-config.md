@@ -2,7 +2,7 @@
 This tutorial explains how to configure the wireless network at OpenWrt for the Ubitiqui RouterStation Pro and Mini-PCI Senao NL-5354MP PLUS ARIES2.
 
 ## Details
-After flashing the router with our custom firmware, we also have installed all packages that are listed in this [file](http://code.google.com/p/cogtra/downloads/detail?name=installed_packages.txt). For detailed information you can check this page: http://wiki.openwrt.org/doc/howto/wireless.essentials
+After flashing the router with our custom firmware, we also have installed all packages that are listed in this [file](https://github.com/ljerezchaves/cogtra/blob/master/rspro-files/installed_packages.txt). For detailed information you can check this page: http://wiki.openwrt.org/doc/howto/wireless.essentials
 
 You can use the following command order to automatically get all wireless configuration, and check the results at `/etc/config/wireless` configuration file:
 ```
