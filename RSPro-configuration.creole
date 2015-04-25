@@ -2,8 +2,8 @@
 
 This tutorial explains how to configure an OpenWrt custom firmware for the following divices:
 
-  1. Ubitiqui RouterStation Pro 680MHZ/4 LAN GIGA/128 MB/3 SLOTS+USB
-  1. Mini-PCI Senao 2,4/5,8GHZ NL-5354MP PLUS ARIES2
+* Ubitiqui RouterStation Pro 680MHZ/4 LAN GIGA/128 MB/3 SLOTS+USB
+* Mini-PCI Senao 2,4/5,8GHZ NL-5354MP PLUS ARIES2
 
 ## Configuration
 Go to OpenWrt root directory, and execute the following command to get access to OpenWrt configuration menu:
